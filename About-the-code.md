@@ -39,7 +39,7 @@ Average F-Score (Macro)	0.84
 Average F-Score (Micro)	0.83
 
 
-SOURCE
+## SOURCE
 •The Dataset
  https://keras.io/api/datasets/fashion_mnist/	
 
