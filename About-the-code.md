@@ -1,4 +1,4 @@
-FIRST PART – THE DATASET
+# FIRST PART – THE DATASET
 	Fashion-MNIST is a dataset of Zalando's article images—consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes. Zalando intends Fashion-MNIST to serve as a direct drop-in replacement for the original MNIST dataset for benchmarking machine learning algorithms. It shares the same image size and structure of training and testing splits.
 Each training and test example is assigned to one of the following labels:
 •	0 T-shirt/top
@@ -12,7 +12,7 @@ Each training and test example is assigned to one of the following labels:
 •	8 Bag
 •	9 Ankle boot
 
-SECOND PART – THE SOURCE CODE
+# SECOND PART – THE SOURCE CODE
 The source code is written in Python programming language and Spyder (integrated development environment) is used to programme.
 
 Convolutional neural network is used for the classification of the dataset. Data must be preprocessed before training the network. If you examine the first image in the training set, you will see that the pixel values are 0 to 255. In the source code these values are scaled in the range 0 to 1 before feeding them into the neural network model. To do this, values get divided by 255. It is important that the trainer and test set are pre-treated in the same way.
